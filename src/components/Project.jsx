@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-function Project({ id, title, deployedLink, githubLink, image }) {
+function Project({ id, title, deployedLink, githubLink, image, linkLabel = "Deployed Site" }) {
   return (
     <div className="col-sm-6 mb-4">
       <div className="card">
@@ -15,9 +15,9 @@ function Project({ id, title, deployedLink, githubLink, image }) {
             width: "100%",
           }}
         >
-          <a href={deployedLink} className="btn btn-primary codeWars">
+          <a href={deployedLink} className="btn codeWars">
             <h4 className="card-title">{title}</h4>
-            <p className="card-text">Deployed Site</p>
+            <p className="card-text">{linkLabel}</p>
           </a>
         </div>
       </div>

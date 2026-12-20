@@ -30,5 +30,6 @@ export const projectsData = [
     deployedLink: "https://www.codewars.com/users/enx-code",
     desc: "This is the website where I practice my JavaScript skills by solving challenges.",
     image: image4,
+    linkLabel: "Completed challenges",
   },
 ];
