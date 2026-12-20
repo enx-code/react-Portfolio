@@ -21,7 +21,7 @@ function Project({ id, title, deployedLink, githubLink, image }) {
           </a>
         </div>
       </div>
-      <Link to={`/work/${id}`}>Details</Link>
+      <Link className="details-link" to={`/work/${id}`}>Details</Link>
     </div>
   );
 }

@@ -274,6 +274,18 @@ img {
 .card {
   margin-bottom: 20px !important;
 }
+.details-link {
+  color: #008000;
+  text-decoration: none;
+  transition:
+    color 1s ease,
+    text-shadow 1s ease;
+}
+.details-link:hover,
+.details-link:focus {
+  color: #39ff14;
+  text-shadow: 0 0 8px #39ff14;
+}
 .border-4 {
   border-color: var(--letter-color) !important;
 }
