@@ -1,17 +1,25 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import MatrixRain from "./matrix/MatrixRain";
 
 const Home = () => {
   const [isHovering, setIsHovering] = useState(false);
-  const imagePath = `${import.meta.env.BASE_URL}matrix.jpeg`;
 
   return (
     <main className="home-page">
-      <div
-        className="jumbotron jumbotron-fluid home-hero"
-        id="hero-bg"
-        style={{ backgroundImage: `url(${imagePath})` }}
-      >
+      <div className="jumbotron jumbotron-fluid home-hero" id="hero-bg">
+        <MatrixRain />
+        <button
+          className="home-info"
+          type="button"
+          aria-label="Information"
+          aria-describedby="home-info-tip"
+        >
+          i
+          <span className="home-info-tip" id="home-info-tip" role="tooltip">
+            you can type any where on digital rain!
+          </span>
+        </button>
         <div className="container home-hero-content">
           <h1 className="display-4 home-title">Create Mindset to Learn!</h1>
         </div>
