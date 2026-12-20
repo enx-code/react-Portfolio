@@ -1,10 +1,8 @@
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import MatrixRain from "./matrix/MatrixRain";
 
 const Home = () => {
-  const [isHovering, setIsHovering] = useState(false);
-
   return (
     <main className="home-page">
       <div className="jumbotron jumbotron-fluid home-hero" id="hero-bg">
@@ -36,22 +34,15 @@ const Home = () => {
                 LinkedIn
               </a>
             </li>
-            <li
-              className="nav-item home-phone-item"
-              onMouseEnter={() => setIsHovering(true)}
-              onMouseLeave={() => setIsHovering(false)}
-              onFocus={() => setIsHovering(true)}
-              onBlur={() => setIsHovering(false)}
-            >
-              <button
-                className="nav-link home-phone-button"
-                type="button"
-                aria-expanded={isHovering}
-                onClick={() => setIsHovering(true)}
+            <li className="nav-item">
+              <a
+                className="nav-link"
+                href="https://wa.me/447785500380"
+                target="_blank"
+                rel="noreferrer"
               >
-                Phone
-              </button>
-              {isHovering && <span className="phone-tooltip">123456789</span>}
+                WhatsApp
+              </a>
             </li>
             <li className="nav-item">
               <Link className="nav-link" to="/contact">

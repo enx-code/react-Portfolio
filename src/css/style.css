@@ -229,8 +229,7 @@ img {
   justify-content: space-around;
   gap: 12px;
 }
-.home-contact-nav .nav-link,
-.home-phone-button {
+.home-contact-nav .nav-link {
   color: var(--border-color) !important;
   border: solid 3px transparent;
   border-bottom-color: var(--border-color);
@@ -240,29 +239,12 @@ img {
 }
 .home-contact-nav .nav-link:hover,
 .home-contact-nav .nav-link:focus,
-.home-phone-button:hover,
-.home-phone-button:focus,
 .work:hover,
 .codeWars:hover {
   border: solid 3px var(--border-color) !important;
   transform: scale(1) !important;
   box-shadow: 0px 0px 20px var(--border-color);
   transition: all 0.3s ease-in-out;
-}
-.home-phone-item {
-  position: relative;
-}
-.phone-tooltip {
-  position: absolute;
-  left: 50%;
-  bottom: calc(100% + 12px);
-  transform: translateX(-50%);
-  white-space: nowrap;
-  background-color: bisque;
-  border: solid 3px var(--border-color);
-  border-radius: 0.375rem;
-  color: var(--letter-color);
-  padding: 6px 10px;
 }
 .nav-pills a:hover {
   color: var(--border-color);
